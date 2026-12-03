@@ -1,7 +1,7 @@
 cask "code-proxy" do
-  version "3.1.11"
-  sha256 "f07f2838d199ea134435ba52c9d5a3bf064df0e27272409a9819313fa62659ba"
-  url "https://github.com/CalsRanna/code_proxy/releases/download/v3.1.11/CodeProxy-macOS.zip"
+  version "3.1.12"
+  sha256 "910c1ea2d053a3008469fa58295e39fe164e61f64494dce84d35d556cc0e6174"
+  url "https://github.com/CalsRanna/code_proxy/releases/download/v3.1.12/CodeProxy-macOS.zip"
   name "Code Proxy"
   desc "Anthropic API proxy manager for Claude Code. Supports macOS, Windows, and Linux."
   homepage "https://github.com/CalsRanna/code_proxy"
